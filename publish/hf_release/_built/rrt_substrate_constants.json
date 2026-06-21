@@ -1,0 +1,9 @@
+{
+  "C_max": 0.98,
+  "n_backbone": 1.25,
+  "d_B": 1.22,
+  "E0_electron": 0.6666666666666666,
+  "E0_proton": 0.9555555555555555,
+  "E0_neutron": 1.0083333333333333,
+  "note": "n_backbone and d_B are Postulate 4.10 inputs, not simulation outputs. Motif E0 values are computed from Definitions 3.1-3.6."
+}

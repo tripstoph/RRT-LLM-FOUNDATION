@@ -1,0 +1,9 @@
+{
+  "n_params": 505725952,
+  "weight_bytes_bf16": 1011451904,
+  "safetensors_path": "C:\\Users\\tripstoph\\Documents\\cjanke_relational-reality-LLM\\RRT-LLM-FOUNDATION\\publish\\hf_release\\_built\\model.safetensors",
+  "config_path": "C:\\Users\\tripstoph\\Documents\\cjanke_relational-reality-LLM\\RRT-LLM-FOUNDATION\\publish\\hf_release\\_built\\config.json",
+  "rrt_iter_num": 21000,
+  "rrt_best_val_loss": 2.8001298904418945,
+  "hf_handle": null
+}

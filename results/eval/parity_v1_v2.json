@@ -1,0 +1,145 @@
+{
+  "generated_at": "2026-06-10T10:32:40.955943+00:00",
+  "v1_l2_core": 0.1558237097162046,
+  "v2_int8_core": 0.1541587080512029,
+  "core_delta_v2_minus_v1": -0.0016650016650016919,
+  "max_abs_task_delta": 0.01831501831501836,
+  "n_tasks_identical": 21,
+  "n_tasks_with_drift": 1,
+  "v1_wall_clock_sec": 1566.2221701145172,
+  "v2_wall_clock_sec": 1652.0181510448456,
+  "per_task": [
+    {
+      "task": "agi_eval_lsat_ar",
+      "v1_l2_acc": 0.3,
+      "v2_int8_acc": 0.3,
+      "delta": 0.0
+    },
+    {
+      "task": "arc_challenge",
+      "v1_l2_acc": 0.2883959044368601,
+      "v2_int8_acc": 0.2883959044368601,
+      "delta": 0.0
+    },
+    {
+      "task": "arc_easy",
+      "v1_l2_acc": 0.5732323232323232,
+      "v2_int8_acc": 0.5732323232323232,
+      "delta": 0.0
+    },
+    {
+      "task": "bigbench_cs_algorithms",
+      "v1_l2_acc": 0.4431818181818182,
+      "v2_int8_acc": 0.4431818181818182,
+      "delta": 0.0
+    },
+    {
+      "task": "bigbench_dyck_languages",
+      "v1_l2_acc": 0.129,
+      "v2_int8_acc": 0.129,
+      "delta": 0.0
+    },
+    {
+      "task": "bigbench_language_identification",
+      "v1_l2_acc": 0.2549,
+      "v2_int8_acc": 0.2549,
+      "delta": 0.0
+    },
+    {
+      "task": "bigbench_operators",
+      "v1_l2_acc": 0.07142857142857142,
+      "v2_int8_acc": 0.07142857142857142,
+      "delta": 0.0
+    },
+    {
+      "task": "bigbench_qa_wikidata",
+      "v1_l2_acc": 0.3665173957974509,
+      "v2_int8_acc": 0.3665173957974509,
+      "delta": 0.0
+    },
+    {
+      "task": "bigbench_repeat_copy_logic",
+      "v1_l2_acc": 0.0,
+      "v2_int8_acc": 0.0,
+      "delta": 0.0
+    },
+    {
+      "task": "boolq",
+      "v1_l2_acc": 0.5963302752293578,
+      "v2_int8_acc": 0.5963302752293578,
+      "delta": 0.0
+    },
+    {
+      "task": "commonsense_qa",
+      "v1_l2_acc": 0.20147420147420148,
+      "v2_int8_acc": 0.20147420147420148,
+      "delta": 0.0
+    },
+    {
+      "task": "copa",
+      "v1_l2_acc": 0.64,
+      "v2_int8_acc": 0.64,
+      "delta": 0.0
+    },
+    {
+      "task": "coqa",
+      "v1_l2_acc": 0.09106852060628837,
+      "v2_int8_acc": 0.09106852060628837,
+      "delta": 0.0
+    },
+    {
+      "task": "hellaswag",
+      "v1_l2_acc": 0.3625771758613822,
+      "v2_int8_acc": 0.3625771758613822,
+      "delta": 0.0
+    },
+    {
+      "task": "hellaswag_zeroshot",
+      "v1_l2_acc": 0.3690499900418243,
+      "v2_int8_acc": 0.3690499900418243,
+      "delta": 0.0
+    },
+    {
+      "task": "jeopardy",
+      "v1_l2_acc": 0.013226263580538498,
+      "v2_int8_acc": 0.013226263580538498,
+      "delta": 0.0
+    },
+    {
+      "task": "lambada_openai",
+      "v1_l2_acc": 0.2633417426741704,
+      "v2_int8_acc": 0.2633417426741704,
+      "delta": 0.0
+    },
+    {
+      "task": "openbook_qa",
+      "v1_l2_acc": 0.36,
+      "v2_int8_acc": 0.36,
+      "delta": 0.0
+    },
+    {
+      "task": "piqa",
+      "v1_l2_acc": 0.6550598476605005,
+      "v2_int8_acc": 0.6550598476605005,
+      "delta": 0.0
+    },
+    {
+      "task": "squad",
+      "v1_l2_acc": 0.08580889309366131,
+      "v2_int8_acc": 0.08580889309366131,
+      "delta": 0.0
+    },
+    {
+      "task": "winograd",
+      "v1_l2_acc": 0.5860805860805861,
+      "v2_int8_acc": 0.5677655677655677,
+      "delta": -0.01831501831501836
+    },
+    {
+      "task": "winogrande",
+      "v1_l2_acc": 0.5098658247829518,
+      "v2_int8_acc": 0.5098658247829518,
+      "delta": 0.0
+    }
+  ]
+}

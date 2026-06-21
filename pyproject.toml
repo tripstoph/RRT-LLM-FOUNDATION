@@ -1,0 +1,35 @@
+[project]
+name = "rrt-llm-foundation"
+version = "0.1.0"
+description = "RRT-355M proof-of-mechanism: softmax-free attention engine, evaluation, and benchmark artifacts"
+requires-python = ">=3.10"
+
+dependencies = [
+    "torch>=2.4",
+    "triton>=3.2",
+    "numpy>=1.26",
+    "safetensors>=0.4",
+    "huggingface_hub>=0.24",
+    "transformers>=4.44",
+    "pyyaml>=6.0",
+]
+
+[project.optional-dependencies]
+eval = [
+    "datasets>=2.20",
+    "scipy>=1.13",
+    "scikit-learn>=1.4",
+]
+dev = [
+    "ruff>=0.6",
+    "pytest>=8.0",
+    "matplotlib>=3.8",
+]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "W", "B", "UP"]
+ignore = ["E501"]

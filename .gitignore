@@ -1,0 +1,35 @@
+# Large state: trained checkpoint + run outputs never go to git.
+_state/
+*.pt
+*.safetensors
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Triton kernel cache
+.triton/
+~/.triton/
+
+# Virtual envs
+.venv/
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Sprint scratch
+*.log
+sprint_scratch/

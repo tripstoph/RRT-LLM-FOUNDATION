@@ -1,0 +1,2 @@
+Tokenizer: openai-community/gpt2 (canonical GPT-2 BPE, vocab 50257).
+Load via `transformers.AutoTokenizer.from_pretrained('openai-community/gpt2')`.
